@@ -1,5 +1,5 @@
 # Header
-[Home](Home)
-[Instalaciones](Instalaciones)
+* [Home](Home)
+* [Instalaciones](Instalaciones)
 
 
